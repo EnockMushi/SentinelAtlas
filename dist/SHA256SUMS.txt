@@ -1,0 +1,2 @@
+cd02087d57eb74fe1daa0cccb0d7f84af5f481e4b78bf38f3bc730912443eaf9  SentinelAtlas-1.0.2-debug.apk  76,078,270 bytes
+8bfabef51582e2b2aff2002aa78347d9f2ac33761d84d0e8c2e2c4cb97435a72  SentinelAtlas-1.0.2-release.apk  53,439,325 bytes

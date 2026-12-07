@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sentinel Atlas</string>
+    <string name="channel_alerts">Sky alerts</string>
+    <string name="channel_alerts_description">Passes overhead and significant live events</string>
+    <string name="ar_title">Sky finder</string>
+</resources>
